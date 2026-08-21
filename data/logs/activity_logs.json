@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-08-19T19:55:00",
+    "device": "Smart Camera",
+    "event": "Data Upload",
+    "status": "Normal"
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-08-19T19:40:00",
+    "device": "Smart TV",
+    "event": "Network Connection",
+    "status": "Normal"
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-08-19T19:20:00",
+    "device": "Smart Camera",
+    "event": "High Traffic",
+    "status": "Warning"
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-08-19T18:42:00",
+    "device": "Smart Camera",
+    "event": "Anomaly Detected",
+    "status": "Critical"
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-08-19T18:20:00",
+    "device": "Smart Bulb",
+    "event": "Device Offline",
+    "status": "Information"
+  }
+]

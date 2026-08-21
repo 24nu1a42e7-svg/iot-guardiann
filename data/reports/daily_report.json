@@ -1,0 +1,14 @@
+{
+  "report_type": "Daily Security Report",
+  "date": "2026-08-19",
+  "summary": {
+    "connected_devices": 5,
+    "active_devices": 4,
+    "anomalies": 2,
+    "critical_threats": 1,
+    "blocked_devices": 0,
+    "security_score": 82
+  },
+  "top_risk_device": "Smart Camera",
+  "status": "Attention Required"
+}

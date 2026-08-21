@@ -1,0 +1,16 @@
+flow_duration,packet_count,bytes_sent,bytes_received,connection_count,destination_count,device_type,label
+10,120,5000,3000,8,3,smart_camera,normal
+12,140,5200,3100,9,3,smart_camera,normal
+8,90,3000,2000,5,2,smart_bulb,normal
+15,160,6500,4200,10,4,smart_tv,normal
+11,130,4800,2900,7,3,smart_camera,normal
+9,100,3500,2200,6,2,smart_bulb,normal
+14,150,6000,3800,9,4,smart_tv,normal
+10,110,4000,2500,7,3,smart_camera,normal
+13,145,5500,3500,8,3,smart_plug,normal
+16,170,7000,4500,11,5,smart_tv,normal
+70,1500,75000,12000,130,25,smart_camera,attack
+85,1800,90000,15000,170,35,smart_camera,attack
+65,1300,68000,10000,120,22,smart_tv,attack
+90,2000,100000,18000,200,40,smart_camera,attack
+75,1600,82000,14000,150,30,smart_bulb,attack

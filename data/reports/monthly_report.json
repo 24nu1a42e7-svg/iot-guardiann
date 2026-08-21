@@ -1,0 +1,20 @@
+{
+  "report_type": "Monthly Security Report",
+  "month": "August 2026",
+  "summary": {
+    "total_devices": 5,
+    "total_network_events": 8421,
+    "total_anomalies": 18,
+    "critical_threats": 2,
+    "high_threats": 5,
+    "medium_threats": 7,
+    "low_threats": 4,
+    "average_security_score": 89
+  },
+  "traffic": {
+    "upload_gb": 8.4,
+    "download_gb": 24.7,
+    "total_gb": 33.1
+  },
+  "recommendation": "Monitor Smart Camera traffic and review device firmware."
+}

@@ -1,0 +1,18 @@
+{
+  "security": {
+    "sensitivity": "medium",
+    "automatic_detection": true
+  },
+  "notifications": {
+    "email_alerts": true,
+    "push_notifications": true,
+    "critical_alerts": true
+  },
+  "appearance": {
+    "theme": "dark"
+  },
+  "network": {
+    "monitoring_enabled": true,
+    "scan_interval_seconds": 30
+  }
+}

@@ -1,0 +1,4 @@
+
+import {useState} from "react";
+const scenarios=["Normal Traffic","High Traffic","Suspicious Connection","Unknown Device","Anomalous Behavior"];
+export default function AttackSimulation(){const [run,setRun]=useState(null);return <div><div className="page-head"><div><h1>🧪 Safe Attack Simulation</h1><p>Use synthetic events only for your college demonstration.</p></div></div><div className="simulation-grid">{scenarios.map(s=><button className="simulation-option" key={s} onClick={()=>setRun(s)}>🧪 <b>{s}</b><small>Run synthetic scenario</small></button>)}</div>{run&&<div className="card simulation-result"><h3>Simulation: {run}</h3><div className="flow"><span>Simulation</span><b>→</b><span>Network Event</span><b>→</b><span>ML Model</span><b>→</b><span>{run==="Normal Traffic"?"Normal":"Anomaly"}</span><b>→</b><span>Alert</span></div><p>IoT Guardian processed the synthetic event. No real attack traffic was generated.</p></div>}</div>}

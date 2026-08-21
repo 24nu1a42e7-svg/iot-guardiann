@@ -1,0 +1,15 @@
+{
+  "report_type": "Weekly Security Report",
+  "period": "2026-08-13 to 2026-08-19",
+  "summary": {
+    "total_devices": 5,
+    "average_active_devices": 4,
+    "total_anomalies": 7,
+    "high_threats": 2,
+    "medium_threats": 3,
+    "low_threats": 2,
+    "average_security_score": 86
+  },
+  "most_active_device": "Smart TV",
+  "highest_risk_device": "Smart Camera"
+}
